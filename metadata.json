@@ -1,0 +1,6 @@
+{
+  "name": "Neon Synthake",
+  "description": "A neon-themed retro Snake game combined with an algorithmic music player. Features custom aesthetics and AI-generated dummy tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

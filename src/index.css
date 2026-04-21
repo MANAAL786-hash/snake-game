@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyan-glow: rgba(0, 243, 255, 0.5); 
+  --color-fuchsia-glow: rgba(255, 0, 255, 0.5); 
+}
+
+@layer utilities {
+  .app-bg {
+    background: radial-gradient(circle at 0% 0%, #1a1a2e 0%, #050507 100%);
+  }
+
+  .glass-panel {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+  }
+
+  .neon-text-cyan {
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+    color: #00f3ff;
+  }
+
+  .neon-text-fuchsia {
+    text-shadow: 0 0 10px rgba(255, 0, 255, 0.5);
+    color: #ff00ff;
+  }
+
+  .game-container {
+    width: 1000px;
+    height: 740px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    grid-template-rows: 1fr 100px;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 24px;
+    position: relative;
+    max-width: 100%;
+  }
+
+  @media (max-width: 1024px) {
+    .game-container {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto auto auto;
+      height: auto;
+      min-height: 100vh;
+      border: none;
+      border-radius: 0;
+    }
+  }
+
+  .snake-grid-container {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+    background: rgba(0,0,0,0.5);
+    border: 2px solid #00f3ff;
+    box-shadow: 0 0 20px rgba(0,243,255,0.2);
+  }
+
+  .snake-part {
+    background: #00f3ff;
+    box-shadow: 0 0 8px #00f3ff;
+    border-radius: 2px;
+  }
+
+  .snake-food {
+    background: #ff00ff;
+    box-shadow: 0 0 12px #ff00ff;
+    border-radius: 50%;
+  }
+
+  .playlist-item {
+    background: rgba(255,255,255,0.02);
+  }
+  
+  .playlist-item.active {
+    background: rgba(0,243,255,0.1);
+    border: 1px solid rgba(0,243,255,0.3);
+  }
+
+  .track-art {
+    background: linear-gradient(45deg, #00f3ff, #ff00ff);
+  }
+
+  .play-btn {
+    background: #00f3ff;
+    color: #000;
+  }
+}
